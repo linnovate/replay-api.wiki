@@ -1,0 +1,2 @@
+Installation
+* [Configuration](kaltura/configuration)
