@@ -1,2 +1,2 @@
 Installation
-* [Configuration](kaltura/configuration)
+* [Configuration](kaltura-configuration)
