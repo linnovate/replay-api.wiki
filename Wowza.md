@@ -1,2 +1,2 @@
-Installation
-* [Configuration](wowza-subtitles-streaming)
+Streaming components
+* [Subtitles setup](wowza-subtitles-streaming)
