@@ -18,5 +18,5 @@ see instructions for setting them up [here](https://www.wowza.com/forums/content
 
 **1. Wowza media cache does not listen to changes on sources content if you changed a content that has already been cached you would have to reset your media cache stores**
 
-**2. If you add a new media cache source you might have to restart your vod edge instance in order to refresh your media cache sources known by the vod app **
+**2. If you add a new media cache source you might have to restart your vod edge instance in order to refresh your media cache sources known by the vod app**
 
