@@ -1,38 +1,32 @@
-## 20.7.16: Begin Iteration 4!!!
+### 20.7.16: Begin Iteration 4!!!
 
-Moty - documnetion
+Moty - documnetion  
+Din - problem delay capture (with Nir)  
+Oldwisenir\Nir- other system + problem delay capture  
+Codejajang\Aviad - Rabbit MQ  
+Moshe - fix frame caption time  
+Alexsander will updated by Codejajang what expect this iteration  
 
-Din - problem delay capture (with Nir).
+**************************************************
+### 21.7.16: Code review day with Jonatan.
 
-Oldwisenir\Nir- other system + problem delay capture
+מוטי:  
+ התחלתי לעבוד על הדוקומנטציה, רוצה לסנכרן את ה SUBTITLES.  
+דין:  
+אתמול עבד על לפתור את בעיית ה DELAY ב - CAPTURE.  
+ניר:  
+ אתמול סידר GIT, היום CODE REVIEW.  
+אביעד:  
+ אתמול עבדתי על להכניס ראביט וסנכרן את אלכסנדר, והיום מכניס ראביט. בגדול צריך גם לטפל בזה שג'ובים יכולים עכשיו לחזור על עצמם אם הם נכשלו.  
+משה:  
+אתמול סידרתי את הזמנים ב CAPTIONS. היום מנסה להגדיר את המיקום של ה captions ליד הוידאו עצמו.  
 
-Codejajang\Aviad - Rabbit MQ
+**************************************************
+### 24.7.16: 17th of Tammuz.
 
-Moshe - fix frame caption time.
+Moty (motyros): Shareable EsLint configs + getting into the new Rabbit MQ.  
+Din (dinzone): Capture bug - video corrupted when killing ffmpeg.  
+Nir (Oldwisenir): Capture bug - delay between ffmpeg.  
+Moshe (moshesharon): Find where to put captions file + refactor captions job to adjust the new Rabbit MQ (with Moty).  
 
-Alexsander will updated by Codejajang what expect this iteration.
-
-
-
-## 21.7.16: Code review day with Jonatan.
-
-מוטי:
- התחלתי לעבוד על הדוקומנטציה, רוצה לסנכרן את הSUBTITLES.
-
-דין:
-
- אתמול עבד על לפתור את בעיית הDELAY ב-CAPTURE.
-
-ניר:
-
- אתמול סידר GIT, היום CODE REVIEW.
-
-אביעד:
-
- אתמול עבדתי על להכניס ראביט וסנכרן את אלכסנדר, והיום מכניס ראביט. בגדול צריך גם לטפל בזה שג'ובים יכולים עכשיו לחזור על עצמם אם הם נכשלו.
-
-משה:
-
- אתמול סידרתי את הזמנים בCAPTIONS.
-היום מנסה להגדיר את המיקום של הcaptions ליד הוידאו עצמו
-
+**************************************************
