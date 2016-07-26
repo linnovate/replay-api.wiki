@@ -38,5 +38,7 @@ Moty (motyros) : system support.
 Nir (Oldwisenir) : protecting us.  
 Aviad (Codejajang) : testing for the consumer.  
 Din (dinzone) : work on ffmpeg clean up.  
+liran : update the presentation - add how we will search data with many DB
+
 
 **************************************************
