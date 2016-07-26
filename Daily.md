@@ -33,10 +33,10 @@ Moshe (moshesharon): Find where to put captions file + refactor captions job to 
 
 ### 26.7.16
 
-Moshe (moshesharon) : wait for moty to work on captions. \n
-Moty (motyros) : system support. \n
-Nir (Oldwisenir) : protecting us. \n
-Aviad (Codejajang) : testing for the consumer. \n
-Din (dinzone) : work on ffmpeg clean up. \n
+Moshe (moshesharon) : wait for moty to work on captions.  
+Moty (motyros) : system support.  
+Nir (Oldwisenir) : protecting us.  
+Aviad (Codejajang) : testing for the consumer.  
+Din (dinzone) : work on ffmpeg clean up.  
 
 **************************************************
