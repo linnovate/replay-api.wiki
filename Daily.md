@@ -30,3 +30,13 @@ Nir (Oldwisenir): Capture bug - delay between ffmpeg.
 Moshe (moshesharon): Find where to put captions file + refactor captions job to adjust the new Rabbit MQ (with Moty).  
 
 **************************************************
+
+### 26.7.16
+
+Moshe (moshesharon) : wait for moty to work on captions
+Moty (motyros) : system support
+Nir (Oldwisenir) : protecting us
+Aviad (Codejajang) : testing for the consumer
+Din (dinzone) : work on ffmpeg clean up
+
+**************************************************
