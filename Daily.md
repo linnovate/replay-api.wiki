@@ -42,3 +42,16 @@ liran : update the presentation - add how we will search data with many DB
 
 
 **************************************************
+
+### 27.7.16
+
+Moshe (moshesharon) :  subtitle access in video element UI side
+Moty (motyros) :  piu piu
+Nir (Oldwisenir) : piu piu
+Aviad (Codejajang) : consumers tests
+Din (dinzone) : adding metadata to video object on capturing
+liran : 
+
+
+**************************************************
+
