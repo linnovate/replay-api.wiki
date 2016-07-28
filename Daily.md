@@ -54,6 +54,7 @@ liran : ???
 
 
 **************************************************
+### 28.7.16
 
 Aviad: Yesterday worked on testings to consumer, also working on it today.  
 Din: Yesterday started a task on figuring out video start & end time, also working on it today.  
