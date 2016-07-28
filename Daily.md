@@ -55,3 +55,9 @@ liran : ???
 
 **************************************************
 
+Aviad: Yesterday worked on testings to consumer, also working on it today.  
+Din: Yesterday started a task on figuring out video start & end time, also working on it today.  
+Klinger: Yesteday wrote tests, also today.  
+Moshe: Yesterday started a task on extracting captions data on UI, also today.  
+
+**************************************************
