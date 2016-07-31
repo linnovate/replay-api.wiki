@@ -62,3 +62,12 @@ Klinger: Yesteday wrote tests, also today.
 Moshe: Yesterday started a task on extracting captions data on UI, also today.  
 
 **************************************************
+
+**************************************************
+### 28.7.16
+
+Din: other system support and a task on figuring out video start & end time  . 
+Klinger: other system support.  
+Moshe: Yesterday finish extracting captions data on UI with standard movie mp4, today check it on mpeg-dash protocol.  
+
+**************************************************
