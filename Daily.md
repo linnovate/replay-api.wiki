@@ -62,8 +62,6 @@ Klinger: Yesteday wrote tests, also today.
 Moshe: Yesterday started a task on extracting captions data on UI, also today.  
 
 **************************************************
-
-**************************************************
 ### 30.7.16
 
 Din: other system support and a task on figuring out video start & end time  . 
@@ -71,3 +69,8 @@ Klinger: other system support.
 Moshe: Yesterday finish extracting captions data on UI with standard movie mp4, today check it on mpeg-dash protocol.  
 
 **************************************************
+### 2.8.16
+Moty (motyros) : Working on integrate the RabbitMQ in the capture + Fix the Captions service.  
+Din (dinzone) : Capture refactor (redesign) to save file as '.ts' and after that convert to '.mp4'.  
+Nir (Oldwisenir) : Change the StreamingSource schema to use replay-schemas + Start investigation the Circles.  
+Aviad (Codejajang) : Continue working on the query API.  
