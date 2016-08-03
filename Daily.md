@@ -74,3 +74,15 @@ Moty (motyros) : Working on integrate the RabbitMQ in the capture + Fix the Capt
 Din (dinzone) : Capture refactor (redesign) to save file as '.ts' and after that convert to '.mp4'.  
 Nir (Oldwisenir) : Change the StreamingSource schema to use replay-schemas + Start investigation the Circles.  
 Aviad (Codejajang) : Continue working on the query API.  
+
+
+**************************************************
+
+### 3.8.16
+
+Moshe (moshesharon) : Worked on authentication, today captions and captions with kaltura.  
+Moty (motyros) : Yesterday worked with Din on _RelativePath_ "Hot-Fix", today write a Mongo init script + **hope** to finally work with Moshe on captions.  
+Nir (Oldwisenir) : Yesterday changed the streaming source schema and move it to replay-common,today check about flavors, cycles with liran.  
+Aviad (Codejajang) :  Yesterday finished part of the api's searches, today sit with Liran about change the tags + working on times and geographic search.  
+Din (dinzone) :  Yesterday worked on _RelativePath_ "Hot-Fix" + [Other system support](https://github.com/linnovate/replay-api/issues/99) + system crash... Today: Video-recorder refactor.  
+Liran (liran100) : Cycles discussion + API flow discussion + environment init.  
