@@ -86,3 +86,18 @@ Nir (Oldwisenir) : Yesterday changed the streaming source schema and move it to 
 Aviad (Codejajang) :  Yesterday finished part of the api's searches, today sit with Liran about change the tags + working on times and geographic search.  
 Din (dinzone) :  Yesterday worked on _RelativePath_ "Hot-Fix" + [Other system support](https://github.com/linnovate/replay-api/issues/99) + system crash... Today: Video-recorder refactor.  
 Liran (liran100) : Cycles discussion + API flow discussion + environment init.  
+
+
+**************************************************
+
+### 4.8.16
+
+Moty: finished MongoInit sample data execution. run BUS flow combining caption service
+Din: Extracted FFmpeg wrapper to replay-common. dividing Video recorder capture and convert logics to 2     different microservice.
+Nir: video bounding polygon service. and merging it to BUS flow.
+Aviad: Yesterday change Queries logic and order from UI. continues Queries changes.
+Moshe: Exited from Eyjpt. works on caption asset of kaltura and bind it to a media asset.
+Liran: Circles . learn promises. setting a global elastic and mongo.
+
+
+
