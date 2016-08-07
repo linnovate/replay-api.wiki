@@ -100,4 +100,20 @@ Moshe: Exited from Eyjpt. works on caption asset of kaltura and bind it to a med
 Liran: Circles . learn promises. setting a global elastic and mongo.  
 
 
+**************************************************
+
+### 7.8.16
+
+Moty: last time: finished MongoInit (for videoRecoder) , now you can install global. today- integrate videoRecorder to queues system(work with Din) and begin integrate captions to queues .
+Din: last time: ffmapeg service to packege and improve his events. today- install Rabbit MQ and solve problems of videoRecorder on queues system(with Moty), and check parser stanag. in his backlog: manipulation on video- data converter, and ext.
+liran: learn sails. learn mocha test. sync with Eliran about create servers, and maybe meeting on cycles.
+Moshe: today: insert the caption on Kaltura.
+Nir: half day support other system.
+Aviad: half day study. 
+Alexander: ?
+
+
+
+
+
 
