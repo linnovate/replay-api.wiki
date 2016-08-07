@@ -106,7 +106,7 @@ Liran: Circles . learn promises. setting a global elastic and mongo.
 
 Moty: last time: finished MongoInit (for videoRecoder) , now you can install global. today- integrate videoRecorder to queues system(work with Din) and begin integrate captions to queues .  
 Din: last time: ffmapeg service to packege and improve his events. today- install Rabbit MQ and solve problems of videoRecorder on queues system(with Moty), and check parser stanag. in his backlog: manipulation on video- data converter, and ext.  
-liran: learn sails. learn mocha test. sync with Eliran about create servers, and maybe meeting on cycles.  
+liran: fix local mongoDB , learn sails. learn mocha test. create temporary mongo and elsatic on azure sync with Eliran about create servers.  
 Moshe: today: insert the caption on Kaltura.  
 Nir: half day support other system.  
 Aviad: half day study.   
