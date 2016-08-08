@@ -112,8 +112,16 @@ Nir: half day support other system.
 Aviad: half day study.   
 Alexander: ?
 
+**************************************************
+
+### 7.8.16
 
 
-
+Moshe (moshesharon) : unknown.  
+Moty (motyros) : today work on caption, **hope** with moshe.  
+Nir (Oldwisenir) : work on video-bounding-service and replace to geo json where it needed.  
+Aviad (Codejajang) : ???
+Din (dinzone) : work on the flow of the stanag and check if it work.  
+Liran (liran100) : ???  
 
 
