@@ -120,7 +120,7 @@ Alexander: ?
 Moshe (moshesharon) : unknown.  
 Moty (motyros) : today work on caption, **hope** with moshe.  
 Nir (Oldwisenir) : work on video-bounding-service and replace to geo json where it needed.  
-Aviad (Codejajang) : ???  
+Aviad (Codejajang) : check on adfs + sharing knowledge on the api, check the elastic and mongo on the cloud.   
 Din (dinzone) : work on the flow of the stanag and check if it work.  
 Liran (liran100) : ???  
 
