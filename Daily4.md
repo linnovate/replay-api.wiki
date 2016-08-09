@@ -1,1 +1,0 @@
-[Daily #4](https://github.com/linnovate/replay-api/wiki/Daily)
