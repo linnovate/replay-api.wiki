@@ -116,7 +116,6 @@ Alexander: ?
 
 ### 8.8.16
 
-
 Moshe (moshesharon) : unknown.  
 Moty (motyros) : today work on caption, **hope** with moshe.  
 Nir (Oldwisenir) : work on video-bounding-service and replace to geo json where it needed.  
@@ -125,3 +124,17 @@ Din (dinzone) : work on the flow of the stanag and check if it work.
 Liran (liran100) : ???  
 
 
+**************************************************
+
+### 9.8.16
+**Moty (motyros) :** Yesterday finished the caption RMQ integration with Moshe (+ elastic-init).  
+Today Check the option to put the caption file on the Kaltura file system.  
+**Din (dinzone) :** Yesterday worked on the flow of Stanag.  
+Today continue + help to Dolev.  
+**Nir (Oldwisenir) :** Yesterday update schema to use GeoJSON object + other system...  
+Today continue to check the GeoJSON + test Mongo & Elastic on Azure + polygons something... (Leaflet something).  
+**Moshe (moshesharon) :** Yesterday finished the caption RMQ integration with Moty.  
+Today work on other project.  
+**Dolev (dolev) :** Setup computer, git and environment + Learn git.  
+**Aviad (Codejajang) :** ???  
+**Liran (liran100) :** ???  
