@@ -138,3 +138,17 @@ Today work on other project.
 **Dolev (dolev) :** Setup computer, git and environment + Learn git.  
 **Aviad (Codejajang) :** ???  
 **Liran (liran100) :** ???  
+
+**************************************************
+
+### 10.8.16
+**Moty (motyros) :** yesterday help dolev to lift his environment, worked on captions, today continue work on captions.  
+**Din (dinzone) :** yesterday work on stanag flow, today the same and maybe split the video recorder.
+**Nir (Oldwisenir) :** yesterday little worked on mongo server+bounding polygon and a lot of system support,
+today sit with moty and sit with din about their missions.  
+**Moshe (moshesharon) :** ??  
+**Dolev (dolev) :** yesterday lift the environment and tried to understand the projects, today learn.  
+**Aviad (Codejajang) :** ???  
+**Liran (liran100) :** today learn how to do tests with mocha and debug with moity, and learn sails.  
+
+
