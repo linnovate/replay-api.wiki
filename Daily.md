@@ -158,5 +158,5 @@ today sit with moty and sit with din about their missions.
 **Moshe (moshesharon) :** Yesterday was trying to make the uploading of captions to Kaltura to work.  
 **Dolev (dolev) :** Today worked on the self studying project, as well as today.  
 **Aviad (CodeJjang) :** Yesterday & Today working on attaching videoId to VideoStandard 0.9 metadatas (metadatas without videoId).  
-**Liran (liran100) :** Learning sails and fixing the PC. 
+**Liran (liran100) :** Learning sails and fixing the PC.  
 **Eliran (eliranbarnoy) :** Yesterday setup Kubernetes, Jenkins, Rancher, Mongo, RabbitMQ, Elasticsearch and today working on configuring RabbitMQ.  
