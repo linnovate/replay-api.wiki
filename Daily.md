@@ -3,9 +3,9 @@
 Moty - documnetion  
 Din - problem delay capture (with Nir)  
 Oldwisenir\Nir- other system + problem delay capture  
-Codejajang\Aviad - Rabbit MQ  
+CodeJjang\Aviad - Rabbit MQ  
 Moshe - fix frame caption time  
-Alexsander will updated by Codejajang what expect this iteration  
+Alexsander will updated by CodeJjang what expect this iteration  
 
 **************************************************
 ### 21.7.16: Code review day with Jonatan.
@@ -36,7 +36,7 @@ Moshe (moshesharon): Find where to put captions file + refactor captions job to 
 Moshe (moshesharon) : wait for moty to work on captions.  
 Moty (motyros) : system support.  
 Nir (Oldwisenir) : protecting us.  
-Aviad (Codejajang) : testing for the consumer.  
+Aviad (CodeJjang) : testing for the consumer.  
 Din (dinzone) : work on ffmpeg clean up.  
 liran : update the presentation - add how we will search data with many DB
 
@@ -48,7 +48,7 @@ liran : update the presentation - add how we will search data with many DB
 Moshe (moshesharon) :  subtitle access in video element UI side  
 Moty (motyros) :  piu piu  
 Nir (Oldwisenir) : piu piu  
-Aviad (Codejajang) : consumers tests  
+Aviad (CodeJjang) : consumers tests  
 Din (dinzone) : adding metadata to video object on capturing  
 liran : ???
 
@@ -73,7 +73,7 @@ Moshe: Yesterday finish extracting captions data on UI with standard movie mp4, 
 Moty (motyros) : Working on integrate the RabbitMQ in the capture + Fix the Captions service.  
 Din (dinzone) : Capture refactor (redesign) to save file as '.ts' and after that convert to '.mp4'.  
 Nir (Oldwisenir) : Change the StreamingSource schema to use replay-schemas + Start investigation the Circles.  
-Aviad (Codejajang) : Continue working on the query API.  
+Aviad (CodeJjang) : Continue working on the query API.  
 
 
 **************************************************
@@ -83,7 +83,7 @@ Aviad (Codejajang) : Continue working on the query API.
 Moshe (moshesharon) : Worked on authentication, today captions and captions with kaltura.  
 Moty (motyros) : Yesterday worked with Din on _RelativePath_ "Hot-Fix", today write a Mongo init script + **hope** to finally work with Moshe on captions.  
 Nir (Oldwisenir) : Yesterday changed the streaming source schema and move it to replay-common,today check about flavors, cycles with liran.  
-Aviad (Codejajang) :  Yesterday finished part of the api's searches, today sit with Liran about change the tags + working on times and geographic search.  
+Aviad (CodeJjang) :  Yesterday finished part of the api's searches, today sit with Liran about change the tags + working on times and geographic search.  
 Din (dinzone) :  Yesterday worked on _RelativePath_ "Hot-Fix" + [Other system support](https://github.com/linnovate/replay-api/issues/99) + system crash... Today: Video-recorder refactor.  
 Liran (liran100) : Cycles discussion + API flow discussion + environment init.  
 
@@ -119,7 +119,7 @@ Alexander: ?
 Moshe (moshesharon) : unknown.  
 Moty (motyros) : today work on caption, **hope** with moshe.  
 Nir (Oldwisenir) : work on video-bounding-service and replace to geo json where it needed.  
-Aviad (Codejajang) : check on adfs + sharing knowledge on the api, check the elastic and mongo on the cloud.   
+Aviad (CodeJjang) : check on adfs + sharing knowledge on the api, check the elastic and mongo on the cloud.   
 Din (dinzone) : work on the flow of the stanag and check if it work.  
 Liran (liran100) : ???  
 
@@ -136,7 +136,7 @@ Today continue to check the GeoJSON + test Mongo & Elastic on Azure + polygons s
 **Moshe (moshesharon) :** Yesterday finished the caption RMQ integration with Moty.  
 Today work on other project.  
 **Dolev (dolev) :** Setup computer, git and environment + Learn git.  
-**Aviad (Codejajang) :** ???  
+**Aviad (CodeJjang) :** ???  
 **Liran (liran100) :** ???  
 
 **************************************************
@@ -148,7 +148,15 @@ Today work on other project.
 today sit with moty and sit with din about their missions.  
 **Moshe (moshesharon) :** ??  
 **Dolev (dolev) :** yesterday lift the environment and tried to understand the projects, today learn.  
-**Aviad (Codejajang) :** ???  
+**Aviad (CodeJjang) :** ???  
 **Liran (liran100) :** today learn how to do tests with mocha and debug with moity, and learn sails.  
 
-
+### 11.8.16
+**Moty (motyros) :** Working on creating captions to the streaming process.
+**Din (dinzone) :** Yesterday worked on integrating stanag, today working on splitting the video recorder.
+**Nir (Oldwisenir) :** Yesterday started to plan how to get rid of Kaltura, today working on adaptive streaming.
+**Moshe (moshesharon) :** Yesterday was trying to make the uploading of captions to Kaltura to work.
+**Dolev (dolev) :** Today worked on the self studying project, as well as today.
+**Aviad (CodeJjang) :** Yesterday & Today working on attaching videoId to VideoStandard 0.9 metadatas (metadatas without videoId).
+**Liran (liran100) :** Learning sails and fixing the PC.
+**Eliran (eliranbarnoy) :** Yesterday setup Kubernetes, Jenkins, Rancher, Mongo, RabbitMQ, Elasticsearch and today working on configuring RabbitMQ.
