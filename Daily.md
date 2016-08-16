@@ -163,8 +163,8 @@ today sit with moty and sit with din about their missions.
 
 
 ### 16.8.16
-**Moty (motyros) :** Completing the captions service to the streaming process, with testings.
-**Nir (Oldwisenir) :** Today sitting with Noy from ICU to understand Circles.
-**Dolev (dolev) :** Yesterday finished the chat project, and today learning Sails.
-**Aviad (CodeJjang) :** Yesterday finished AttachVideoToMetadata Service with basic tests, today I'm adding few complicated tests case.
-**Liran (liran100) :** Setting up the environment and configuring a working server for Eliran.
+**Moty (motyros) :** Completing the captions service to the streaming process, with testings.  
+**Nir (Oldwisenir) :** Today sitting with Noy from ICU to understand Circles.  
+**Dolev (dolev) :** Yesterday finished the chat project, and today learning Sails.  
+**Aviad (CodeJjang) :** Yesterday finished AttachVideoToMetadata Service with basic tests, today I'm adding few complicated tests case.  
+**Liran (liran100) :** Setting up the environment and configuring a working server for Eliran.  
