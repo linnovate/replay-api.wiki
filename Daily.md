@@ -168,3 +168,12 @@ today sit with moty and sit with din about their missions.
 **Dolev (dolev) :** Yesterday finished the chat project, and today learning Sails.  
 **Aviad (CodeJjang) :** Yesterday finished AttachVideoToMetadata Service with basic tests, today I'm adding few complicated tests case.  
 **Liran (liran100) :** Setting up the environment and configuring a working server for Eliran.  
+
+==================================================================
+
+### 22.8.16
+**Moty (motyros) : check ts tool
+**Nir (Oldwisenir) : fix read me document
+**Dolev (dolev) : install full environment on the pc, and raise exceptions 
+**Aviad (CodeJjang) : fix read me document 
+**Liran (liran100) : organize the tasks in zenhub
