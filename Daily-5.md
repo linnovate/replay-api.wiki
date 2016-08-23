@@ -10,8 +10,8 @@
 
 23.8.16
 
-**Aviad :** finished README docs and release, look for the rabbit.
-**Nir :** finished README and streamlistener fixing. pm2 deployment for consumers
-**D0l3v :** hafifat sails
-**M01ty :** cleaning repos code...floor. works with devops people.
-**Mosh3 :** adfs
+**Aviad :** finished README docs and release, look for the rabbit.  
+**Nir :** finished README and streamlistener fixing. pm2 deployment for consumers.  
+**D0l3v :** hafifat sails.  
+**M01ty :** cleaning repos code...floor. works with devops people.  
+**Mosh3 :** adfs.  
