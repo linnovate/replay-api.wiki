@@ -160,4 +160,27 @@ mkdir pm2-scripts
 }
 ```
 
+### video-recorder.json config file example
+```
+{
+  apps : [{
+    name        : "video-recorder",
+    script		: "index.js",
+    cwd     	: "/home/linnovate3/vod/replay-infra/video-recorder",
+    watch       : true,
+    env 		: {
+    INDEX 		: "102",
+	MONGO_DATABASE: "replay_dev",
+	MONGO_HOST 	: "localhost",
+	MONGO_PORT	: "27017",
+	STORAGE_PATH: "/home/linnovate3/vod_storage_data",
+	NODE_ENV: "development"
+    },
+    env_production: {
+       NODE_ENV: "production"
+    }
+  }]
+}
+```
+
 **note: you might need to change _cwd_ paths on deployment**
