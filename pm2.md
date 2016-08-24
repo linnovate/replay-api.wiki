@@ -184,3 +184,20 @@ mkdir pm2-scripts
 ```
 
 **note: you might need to change _cwd_ paths on deployment**
+
+## running pm2 
+to run all our node process.json description file use:
+```
+pm2 start /path/to/directory/pm2-scripts/* 
+```
+
+# Keymetrics
+
+Keymetrics is the pm2 monitoring gui
+
+in order to use keyframe you need to link it to a pm2 instance
+
+## Configuring
+go here <https://app.keymetrics.io/#/>
+1. add new Bucket (free versions allow only 1 bucket at a time)
+2. use the link command specified after creating the bucket
