@@ -24,5 +24,16 @@
 **Moshe (moshesharon):** Checking S3 object storage & ADFS.  
 **Eliran (eliranbarnoy):** Keep working on server setup + Docker... (Devops)
 
+29.8.16
+==========
+**Aviad (CodeJjang):** in test.  
+**Nir (oldwisenir):** yesterday was in refael and return with very important conclusion. today drop kaltura.  
+**Dolev (Dolevco):** yesterday build some UI for authorization,created page with the parameters and more features.  
+**Moty (motyros):**help to refael.  
+**Moshe (moshesharon):** worked on the adfs, and s3, and today continue.  
+**Eliran (eliranbarnoy):** ???  
+**Refael:** yesterday rerange the api and ui docker, today continue.  
+**Din (dinzone):** yesterday worked on the transport-stream consumer,almost finish,today continue and help klinger on droping kaltura.  
+
 
 
