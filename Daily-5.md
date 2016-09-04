@@ -43,9 +43,9 @@
 **Moty (motyros):** ???  
 **Moshe (moshesharon):** last time set with itzik, and worked on the adfs authentication, today sit with aviad about it.  
 **Eliran (eliranbarnoy):** ???  
-**Refael:** last time was sick, today about dockers.  
+**Refael (faelb):** last time was sick, today about dockers.  
 **Din (dinzone):** finaly split the video recorder to two services, today work on resolution + help klinger about kaltura and smil file issues.  
-** Liran (liran100):** last time learn sails, today the same and prepre moity aobut the missions with aviad
+**Liran (liran100):** last time learn sails, today the same and prepre moity aobut the missions with aviad
 
 
 
