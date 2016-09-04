@@ -35,5 +35,17 @@
 **Refael:** yesterday rerange the api and ui docker, today continue.  
 **Din (dinzone):** yesterday worked on the transport-stream consumer,almost finish,today continue and help klinger on droping kaltura.  
 
+4.9.16
+==========
+**Aviad (CodeJjang):**  
+**Nir (oldwisenir):** last time worked on new video schema, drop kaltura and creating smil file, today work about last time things + streaming bitrate + circles.  
+**Dolev (Dolevco):** last time finish with the compartment page, added api for day filters, worked about the logic of circles.  
+**Moty (motyros):** ???  
+**Moshe (moshesharon):** last time set with itzik, and worked on the adfs authentication, today sit with aviad about it.  
+**Eliran (eliranbarnoy):** ???  
+**Refael:** last time was sick, today about dockers.  
+**Din (dinzone):** finaly split the video recorder to two services, today work on resolution + help klinger about kaltura and smil file issues.  
+** Liran (liran100):** last time learn sails, today the same and prepre moity aobut the missions with aviad
+
 
 
