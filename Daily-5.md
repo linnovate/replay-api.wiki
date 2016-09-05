@@ -27,25 +27,34 @@
 29.8.16
 ==========
 **Aviad (CodeJjang):** in test.  
-**Nir (oldwisenir):** yesterday was in refael and return with very important conclusion. today drop kaltura.  
+**Nir (oldwisenir):** yesterday was in Refael and return with very important conclusion. today drop Kaltura.  
 **Dolev (Dolevco):** yesterday build some UI for authorization,created page with the parameters and more features.  
-**Moty (motyros):**help to refael.  
-**Moshe (moshesharon):** worked on the adfs, and s3, and today continue.  
+**Moty (motyros):**help to Refael.  
+**Moshe (moshesharon):** worked on the ADFS, and S3, and today continue.  
 **Eliran (eliranbarnoy):** ???  
-**Refael:** yesterday rerange the api and ui docker, today continue.  
+**Refael:** yesterday rearrange the api and ui docker, today continue.  
 **Din (dinzone):** yesterday worked on the transport-stream consumer,almost finish,today continue and help klinger on droping kaltura.  
 
 4.9.16
 ==========
 **Aviad (CodeJjang):**  
-**Nir (oldwisenir):** last time worked on new video schema, drop kaltura and creating smil file, today work about last time things + streaming bitrate + circles.  
+**Nir (oldwisenir):** last time worked on new video schema, drop Kaltura and creating Smil file, today work about last time things + streaming bitrate + circles.  
 **Dolev (Dolevco):** last time finish with the compartment page, added api for day filters, worked about the logic of circles.  
 **Moty (motyros):** ???  
-**Moshe (moshesharon):** last time set with itzik, and worked on the adfs authentication, today sit with aviad about it.  
+**Moshe (moshesharon):** last time set with Itzik, and worked on the ADFS authentication, today sit with Aviad about it.  
 **Eliran (eliranbarnoy):** ???  
 **Refael (faelb):** last time was sick, today about dockers.  
-**Din (dinzone):** finaly split the video recorder to two services, today work on resolution + help klinger about kaltura and smil file issues.  
-**Liran (liran100):** last time learn sails, today the same and prepre moity aobut the missions with aviad
+**Din (dinzone):** finally split the video recorder to two services, today work on resolution + help Klinger about Kaltura and smil file issues.  
+**Liran (liran100):** last time learn sails, today the same and prepare Moty about the missions with Aviad
 
-
-
+5.9.16
+==========
+**Aviad (CodeJjang):** Yesterday finish some Kaltura removing, today ADFS.  
+**Nir (oldwisenir):** Yesterday teaching + cycles + smil, today keep working on the smil.  
+**Din (dinzone):** Yesterday finish resolution - need more research on CRF, today helping Klinger on smil + integation with Aviad on the new video schema.  
+**Dolev (Dolevco):** Yesterday started the authorization service, and continue working on that today.  
+**Moty (motyros):** Yesterday a little work with Refael & captions, today continue working on the captions.  
+**Liran (liran100):**  
+**Moshe (moshesharon):**  
+**Eliran (eliranbarnoy):**    
+**Refael (faelb):**  
