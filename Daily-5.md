@@ -53,7 +53,7 @@
 **Nir (oldwisenir):** Yesterday teaching + cycles + smil, today keep working on the smil.  
 **Din (dinzone):** Yesterday finish resolution - need more research on CRF, today helping Klinger on smil + integation with Aviad on the new video schema.  
 **Dolev (Dolevco):** Yesterday started the authorization service, and continue working on that today.  
-**Moty (motyros):** Yesterday a little work with Refael & captions, today continue working on the captions.  
+**Moty (motyros):** Yesterday a little work with Refael & started to look the PM2, today continue working on the captions.  
 **Liran (liran100):**  
 **Moshe (moshesharon):**  
 **Eliran (eliranbarnoy):**    
