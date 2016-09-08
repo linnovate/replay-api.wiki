@@ -58,3 +58,10 @@
 **Moshe (moshesharon):**  
 **Eliran (eliranbarnoy):**    
 **Refael (faelb):**  
+
+8.9.16
+===============
+**Aviad :** ADFS.  
+**Nir :** Tests for media-url, video-bounding, and smil generator.  
+**Moty :** Captions and dockers with lior.  
+**Dolev :** Compratment  
