@@ -65,3 +65,14 @@
 **Nir :** Tests for media-url, video-bounding, and smil generator.  
 **Moty :** Captions and dockers with lior.  
 **Dolev :** Compratment  
+
+14.9.16
+==========
+**Moty (motyros):** Yesterday PM2 + a little work with Kisos.  
+Today continue working with Kisos + also work on the logger (will check maybe logs for elastic).  
+**Din (dinzone):** Yesterday test on transport-stream-processing-service consumer.  
+Today continue working on the test + check Alex review/tutorial.  
+**Nir (oldwisenir):** Yesterday finish the feature of playing authorized video (by the times of the authorization).  
+Today work with Dolev on the authorization API.  
+**Dolev (Dolevco):** Yesterday worked on API to get authorization by times. Today refer on Nir...  
+**Liran (liran100):**  Today checking on tools for efficiency & load testing on the Wowza server + will talk with Moish about the process of insertion to our local company web.   
