@@ -76,3 +76,11 @@ Today continue working on the test + check Alex review/tutorial.
 Today work with Dolev on the authorization API.  
 **Dolev (Dolevco):** Yesterday worked on API to get authorization by times. Today refer on Nir...  
 **Liran (liran100):**  Today checking on tools for efficiency & load testing on the Wowza server + will talk with Moish about the process of insertion to our local company web.   
+
+18.9.16
+===============
+**Aviad :** Fix swagger to work with our api microservices.  
+**Din :** Read about the frontend.
+**Liran :** Load testings for Wowza.
+**Moty :** Working on the logger. 
+**Dolev :** Tests for set authorization service.
