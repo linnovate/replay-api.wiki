@@ -82,7 +82,7 @@ Today work with Dolev on the authorization API.
 **Aviad :** Fix swagger to work with our api microservices.  
 **Din :** Read about the frontend.  
 **Liran :** Load testings for Wowza.  
-**Moty :** Working on the logger. 
+**Moty :** Working on the logger.  
 **Dolev :** Tests for set authorization service.  
 
 21.9.16
