@@ -80,16 +80,16 @@ Today work with Dolev on the authorization API.
 18.9.16
 ===============
 **Aviad :** Fix swagger to work with our api microservices.  
-**Din :** Read about the frontend.
-**Liran :** Load testings for Wowza.
+**Din :** Read about the frontend.  
+**Liran :** Load testings for Wowza.  
 **Moty :** Working on the logger. 
-**Dolev :** Tests for set authorization service.
+**Dolev :** Tests for set authorization service.  
 
 21.9.16
 ==============================
-**Aviad :** Swagger is in!. Authorization service done. test produce with correct params.
-**Moty :** finished logger component begadol. beikaron will add logstash in logger component.
-**Dolev :** tests for Authorization cron job. where to put.
-**Din :** guardians of the galaxy. UI research.
-**Liran :** look at alex job. learn angular. search mpeg-dash load tests tools.
-**Nir :** Media-url-provider requests by compartment.
+**Aviad :** Swagger is in!. Authorization service done. test produce with correct params.  
+**Moty :** finished logger component begadol. beikaron will add logstash in logger component.  
+**Dolev :** tests for Authorization cron job. where to put.  
+**Din :** guardians of the galaxy. UI research.  
+**Liran :** look at alex job. learn angular. search mpeg-dash load tests tools.  
+**Nir :** Media-url-provider requests by compartment.  
